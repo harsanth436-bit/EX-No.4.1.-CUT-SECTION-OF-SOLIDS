@@ -11,36 +11,33 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.Open  the new file and then select the sketch icon. Then Select the plane for sketching.
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+2.Draw a line of 70mm in the origin on the x axis. On both ends of the line draw a circle of diameter 12mm and then draw another circle of radius 15mm at the both     ends of the lines. Then trim the lines.
+3.Then draw a circle of diameters 50mm and 30mm and 20mm on the origin of the x axis.Then draw the lines and connect the circles using tangent.
+<img width="807" height="437" alt="image" src="https://github.com/user-attachments/assets/7b2b8881-7c0b-4707-98b8-8f0342b07437" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+4.Then extrude the left and right side of the drawing to a length of 10mm. By selecting the operation as a new body.
+<img width="800" height="330" alt="image" src="https://github.com/user-attachments/assets/e0580c85-5758-4c45-8493-c6d753fc66f5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+5.Then extrude the circle of diameter 50mm to the distance of 38mm. By selecting the operation as join.
+<img width="783" height="358" alt="image" src="https://github.com/user-attachments/assets/a698f887-df6c-4b8f-8882-61fbe82a21a7" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+6. Then extrude the circle of diameter 30mm to the distance of 32mm by the the operation as new body .
+   <img width="791" height="395" alt="image" src="https://github.com/user-attachments/assets/8078d4dd-ca43-4239-8f14-3fbad464c8f0" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+7.Then select the offset plane to the right side of the drawing and then draw a circle of diameter 6mm on the distance of 12mm from the top of the drawing.
+<img width="811" height="572" alt="image" src="https://github.com/user-attachments/assets/da8f497b-4cfa-449e-8b27-41cb655bb4e9" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+8. Then extrude the circle of distance 30mm by selecting the operation as cut.
+<img width="792" height="440" alt="image" src="https://github.com/user-attachments/assets/ff269b67-0ed8-4ab7-9f18-0becf9f2ccf5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+9. Then save the drawing in the file.
 
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
-
-8.Use revolve option to convert 2D to 3D.
-
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
 
 ## OUTPUT:
+<img width="778" height="430" alt="image" src="https://github.com/user-attachments/assets/ba6a4eb8-317e-415e-9e28-cd583ee0534f" />
+<img width="806" height="557" alt="image" src="https://github.com/user-attachments/assets/e2c194fa-20cc-48b8-beb1-f093bd4e990c" />
 
 ## RESULT:
 
